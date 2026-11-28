@@ -1,0 +1,2671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zaza Online & Physical Coaching Program | Dec 7, 2026 – Jan 29, 2027</title>
+    <style>
+        /* =====================================================================
+           DESIGN TOKENS & RESET (Self-Contained Modern Academic Palette)
+           ===================================================================== */
+        :root {
+            --navy-950: #060d19;
+            --navy-900: #0b172a;
+            --navy-800: #132542;
+            --navy-700: #1e3a66;
+            --emerald-700: #047857;
+            --emerald-600: #059669;
+            --emerald-500: #10b981;
+            --emerald-100: #d1fae5;
+            --emerald-50: #ecfdf5;
+            --gold-500: #d97706;
+            --gold-400: #f59e0b;
+            --gold-300: #fbbf24;
+            --gold-100: #fef3c7;
+            --rose-600: #e11d48;
+            --rose-100: #ffe4e6;
+            --rose-50: #fff1f2;
+            --slate-900: #0f172a;
+            --slate-800: #1e293b;
+            --slate-700: #334155;
+            --slate-600: #475569;
+            --slate-500: #64748b;
+            --slate-400: #94a3b8;
+            --slate-300: #cbd5e1;
+            --slate-200: #e2e8f0;
+            --slate-100: #f1f5f9;
+            --slate-50: #f8fafc;
+            --white: #ffffff;
+            --shadow-sm: 0 1px 3px rgba(11, 23, 42, 0.08);
+            --shadow-md: 0 8px 24px rgba(11, 23, 42, 0.08);
+            --shadow-lg: 0 18px 40px rgba(6, 13, 25, 0.16);
+            --radius-sm: 0.5rem;
+            --radius-md: 0.875rem;
+            --radius-lg: 1.25rem;
+            --radius-xl: 1.5rem;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: var(--slate-800);
+            background-color: var(--slate-50);
+            line-height: 1.5;
+        }
+
+        body {
+            overflow-x: hidden;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .hidden {
+            display: none !important;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1220px;
+            margin: 0 auto;
+            padding: 0 1.25rem;
+        }
+
+        /* =====================================================================
+           BUTTONS, INPUTS & BADGES
+           ===================================================================== */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1.25rem;
+            border-radius: var(--radius-md);
+            font-weight: 700;
+            font-size: 0.875rem;
+            cursor: pointer;
+            border: 1px solid transparent;
+            text-decoration: none;
+            transition: all 0.18s ease;
+            user-select: none;
+        }
+
+        .btn:active {
+            transform: scale(0.98);
+        }
+
+        .btn-sm {
+            padding: 0.5rem 0.875rem;
+            font-size: 0.78rem;
+            border-radius: 0.65rem;
+        }
+
+        .btn-emerald {
+            background: var(--emerald-600);
+            color: var(--white);
+            box-shadow: 0 4px 12px rgba(5, 150, 105, 0.25);
+        }
+        .btn-emerald:hover { background: var(--emerald-500); }
+
+        .btn-navy {
+            background: var(--navy-900);
+            color: var(--white);
+        }
+        .btn-navy:hover { background: var(--navy-800); }
+
+        .btn-gold {
+            background: var(--gold-400);
+            color: var(--navy-950);
+        }
+        .btn-gold:hover { background: var(--gold-300); }
+
+        .btn-outline-light {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(255, 255, 255, 0.2);
+            color: var(--white);
+        }
+        .btn-outline-light:hover { background: rgba(255, 255, 255, 0.16); }
+
+        .btn-outline-slate {
+            background: var(--white);
+            border-color: var(--slate-300);
+            color: var(--slate-700);
+        }
+        .btn-outline-slate:hover {
+            background: var(--slate-100);
+            border-color: var(--slate-400);
+        }
+
+        .btn-rose-soft {
+            background: var(--rose-50);
+            border-color: #fecdd3;
+            color: var(--rose-600);
+        }
+        .btn-rose-soft:hover {
+            background: var(--rose-600);
+            color: var(--white);
+            border-color: var(--rose-600);
+        }
+
+        .btn-rose {
+            background: var(--rose-600);
+            color: var(--white);
+        }
+        .btn-rose:hover { background: #be123c; }
+
+        .form-group {
+            margin-bottom: 1rem;
+        }
+
+        .form-label {
+            display: block;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: var(--slate-700);
+            margin-bottom: 0.4rem;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 0.72rem 0.95rem;
+            border: 1px solid var(--slate-300);
+            border-radius: var(--radius-md);
+            font-size: 0.9rem;
+            color: var(--slate-900);
+            background: var(--white);
+            outline: none;
+            transition: border-color 0.15s ease, box-shadow 0.15s ease;
+        }
+
+        .form-control:focus {
+            border-color: var(--emerald-600);
+            box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.15);
+        }
+
+        .mono {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            padding: 0.25rem 0.65rem;
+            border-radius: 999px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.02em;
+        }
+
+        .badge-emerald { background: var(--emerald-100); color: var(--emerald-700); }
+        .badge-gold { background: var(--gold-100); color: #92400e; }
+        .badge-rose { background: var(--rose-100); color: var(--rose-600); }
+        .badge-slate { background: var(--slate-200); color: var(--slate-700); }
+
+        /* =====================================================================
+           HEADER & NAVIGATION
+           ===================================================================== */
+        .top-strip {
+            background: var(--emerald-700);
+            color: var(--white);
+            text-align: center;
+            font-size: 0.78rem;
+            font-weight: 600;
+            padding: 0.45rem 1rem;
+        }
+
+        .site-header {
+            position: sticky;
+            top: 0;
+            z-index: 40;
+            background: rgba(11, 23, 42, 0.96);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            color: var(--white);
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 4.5rem;
+            gap: 1rem;
+            flex-wrap: wrap;
+            padding: 0.6rem 0;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            color: var(--white);
+        }
+
+        .brand-icon {
+            width: 2.6rem;
+            height: 2.6rem;
+            border-radius: 0.8rem;
+            background: linear-gradient(135deg, var(--emerald-500), var(--emerald-700));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            font-size: 1.25rem;
+            color: var(--white);
+            box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+            flex-shrink: 0;
+        }
+
+        .brand-title {
+            font-weight: 800;
+            font-size: 1.05rem;
+            line-height: 1.15;
+            display: block;
+        }
+
+        .brand-sub {
+            font-size: 0.72rem;
+            color: var(--emerald-500);
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            display: block;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 1.25rem;
+            flex-wrap: wrap;
+        }
+
+        .nav-links a {
+            color: var(--slate-300);
+            text-decoration: none;
+            font-size: 0.86rem;
+            font-weight: 600;
+            transition: color 0.15s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--emerald-500);
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+        }
+
+        /* =====================================================================
+           HERO & LIVE COUNTDOWN
+           ===================================================================== */
+        .hero {
+            background: radial-gradient(circle at 12% 20%, rgba(16, 185, 129, 0.18), transparent 45%),
+                        radial-gradient(circle at 88% 80%, rgba(245, 158, 11, 0.16), transparent 45%),
+                        var(--navy-900);
+            color: var(--white);
+            padding: 3.5rem 0 4rem;
+            border-bottom: 1px solid var(--navy-700);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.25fr 0.95fr;
+            gap: 2.5rem;
+            align-items: center;
+        }
+
+        .hero-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(16, 185, 129, 0.14);
+            border: 1px solid rgba(16, 185, 129, 0.35);
+            color: #6ee7b7;
+            padding: 0.35rem 0.85rem;
+            border-radius: 999px;
+            font-size: 0.76rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .hero h1 {
+            font-size: clamp(1.9rem, 3.8vw, 2.95rem);
+            font-weight: 800;
+            line-height: 1.15;
+            margin-bottom: 1rem;
+            letter-spacing: -0.02em;
+        }
+
+        .hero h1 span {
+            color: var(--gold-300);
+        }
+
+        .hero p {
+            color: var(--slate-300);
+            font-size: 1.02rem;
+            margin-bottom: 1.5rem;
+            max-width: 600px;
+        }
+
+        .hero-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.65rem;
+            margin-bottom: 1.75rem;
+        }
+
+        .hero-tag {
+            background: var(--navy-800);
+            border: 1px solid var(--navy-700);
+            padding: 0.45rem 0.85rem;
+            border-radius: 0.75rem;
+            font-size: 0.8rem;
+            color: var(--slate-200);
+        }
+
+        .hero-tag strong {
+            color: var(--emerald-500);
+        }
+
+        .hero-cta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.85rem;
+        }
+
+        .countdown-card {
+            background: var(--navy-800);
+            border: 1px solid var(--navy-700);
+            border-radius: var(--radius-xl);
+            padding: 1.75rem;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .countdown-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .countdown-boxes {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0.65rem;
+            margin: 1.25rem 0;
+        }
+
+        .cd-box {
+            background: var(--navy-950);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: var(--radius-md);
+            padding: 0.85rem 0.4rem;
+            text-align: center;
+        }
+
+        .cd-num {
+            display: block;
+            font-size: 1.75rem;
+            font-weight: 800;
+            color: var(--emerald-500);
+            line-height: 1.1;
+        }
+
+        .cd-box:last-child .cd-num {
+            color: var(--gold-300);
+        }
+
+        .cd-lbl {
+            font-size: 0.68rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--slate-400);
+            font-weight: 700;
+        }
+
+        .timeline-box {
+            background: var(--navy-900);
+            border-radius: var(--radius-md);
+            padding: 0.9rem 1rem;
+            font-size: 0.82rem;
+            display: grid;
+            gap: 0.45rem;
+        }
+
+        .timeline-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 0.5rem;
+        }
+
+        /* =====================================================================
+           SECTIONS & TIMETABLE CARDS
+           ===================================================================== */
+        .section {
+            padding: 4rem 0;
+        }
+
+        .section-alt {
+            background: var(--slate-100);
+            border-top: 1px solid var(--slate-200);
+            border-bottom: 1px solid var(--slate-200);
+        }
+
+        .section-head {
+            text-align: center;
+            max-width: 720px;
+            margin: 0 auto 2.5rem;
+        }
+
+        .section-kicker {
+            color: var(--emerald-600);
+            font-weight: 800;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            display: block;
+            margin-bottom: 0.4rem;
+        }
+
+        .section-title {
+            font-size: clamp(1.5rem, 2.8vw, 2.15rem);
+            font-weight: 800;
+            color: var(--navy-900);
+            margin-bottom: 0.6rem;
+        }
+
+        .section-desc {
+            color: var(--slate-600);
+            font-size: 0.95rem;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+        }
+
+        .grid-4 {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.25rem;
+        }
+
+        .clinic-card {
+            background: var(--white);
+            border: 1px solid var(--slate-200);
+            border-radius: var(--radius-lg);
+            padding: 1.75rem;
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .clinic-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--emerald-500);
+        }
+
+        .clinic-card.morning::before { background: var(--gold-400); }
+        .clinic-card.evening::before { background: var(--navy-700); }
+
+        .clinic-time {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: var(--navy-900);
+            margin: 0.85rem 0 0.25rem;
+        }
+
+        .clinic-subject {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--emerald-700);
+            margin-bottom: 0.75rem;
+        }
+
+        .clinic-meta {
+            margin-top: 1.25rem;
+            padding-top: 0.9rem;
+            border-top: 1px solid var(--slate-100);
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: var(--slate-700);
+        }
+
+        /* =====================================================================
+           PACKAGE CARDS & CALCULATOR LAYOUT
+           ===================================================================== */
+        .pkg-card {
+            background: var(--white);
+            border: 1px solid var(--slate-200);
+            border-radius: var(--radius-lg);
+            padding: 1.4rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .pkg-card.featured {
+            background: var(--navy-900);
+            color: var(--white);
+            border: 2px solid var(--gold-400);
+        }
+
+        .pkg-price {
+            font-size: 1.75rem;
+            font-weight: 800;
+            margin: 0.5rem 0;
+            color: var(--navy-900);
+        }
+
+        .pkg-card.featured .pkg-price {
+            color: var(--emerald-500);
+        }
+
+        .booking-wrapper {
+            margin-top: 2.5rem;
+            background: var(--white);
+            border: 1px solid var(--slate-200);
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-md);
+            overflow: hidden;
+            display: grid;
+            grid-template-columns: 1.35fr 0.95fr;
+        }
+
+        .booking-form-side {
+            padding: 2rem;
+        }
+
+        .booking-summary-side {
+            background: var(--navy-900);
+            color: var(--white);
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .payment-banner {
+            background: var(--emerald-50);
+            border: 1px solid #a7f3d0;
+            border-radius: var(--radius-lg);
+            padding: 1.1rem;
+            margin-bottom: 1.4rem;
+        }
+
+        .pay-numbers-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.75rem;
+            margin: 0.75rem 0;
+        }
+
+        .pay-num-box {
+            background: var(--white);
+            border: 1px solid var(--slate-200);
+            border-radius: var(--radius-md);
+            padding: 0.7rem 0.85rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.5rem;
+        }
+
+        .form-row-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .mode-switch {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.5rem;
+        }
+
+        .mode-btn {
+            padding: 0.7rem 0.6rem;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--slate-300);
+            background: var(--white);
+            font-weight: 700;
+            font-size: 0.8rem;
+            color: var(--slate-600);
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+
+        .mode-btn.active {
+            border: 2px solid var(--emerald-600);
+            background: var(--emerald-50);
+            color: var(--emerald-700);
+        }
+
+        .option-panel {
+            background: var(--slate-50);
+            border: 1px solid var(--slate-200);
+            border-radius: var(--radius-lg);
+            padding: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .clinic-check-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            background: var(--white);
+            border: 1px solid var(--slate-200);
+            border-radius: var(--radius-md);
+            padding: 0.75rem 0.9rem;
+            margin-top: 0.6rem;
+            cursor: pointer;
+        }
+
+        .clinic-check-row:hover {
+            border-color: var(--emerald-500);
+        }
+
+        .clinic-check-left {
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+        }
+
+        .clinic-check-left input[type="checkbox"] {
+            width: 1.1rem;
+            height: 1.1rem;
+            accent-color: var(--emerald-600);
+        }
+
+        .summary-list-box {
+            background: var(--navy-950);
+            border: 1px solid var(--navy-700);
+            border-radius: var(--radius-md);
+            padding: 0.9rem;
+            font-size: 0.82rem;
+            color: var(--slate-300);
+            margin: 1rem 0;
+            display: grid;
+            gap: 0.4rem;
+        }
+
+        .summary-total-num {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--gold-300);
+            line-height: 1.1;
+        }
+
+        /* =====================================================================
+           STUDENT LIVE PORTAL
+           ===================================================================== */
+        .portal-login-card {
+            max-width: 540px;
+            margin: 0 auto;
+            background: var(--white);
+            border: 1px solid var(--slate-200);
+            border-radius: var(--radius-xl);
+            padding: 2rem;
+            box-shadow: var(--shadow-md);
+        }
+
+        .classroom-panel {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--navy-900);
+            color: var(--white);
+            border: 1px solid var(--navy-700);
+            border-radius: var(--radius-xl);
+            padding: 2rem;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .classroom-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 1rem;
+            padding-bottom: 1.25rem;
+            border-bottom: 1px solid var(--navy-700);
+            margin-bottom: 1.5rem;
+        }
+
+        .unlocked-clinic-item {
+            background: var(--navy-800);
+            border: 1px solid rgba(16, 185, 129, 0.45);
+            border-radius: var(--radius-lg);
+            padding: 1.25rem;
+            margin-bottom: 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .unlocked-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        /* =====================================================================
+           PRIVATE ADMIN DASHBOARD & MODAL
+           ===================================================================== */
+        .modal-backdrop {
+            position: fixed;
+            inset: 0;
+            z-index: 60;
+            background: rgba(6, 13, 25, 0.84);
+            backdrop-filter: blur(4px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem;
+        }
+
+        .modal-box {
+            background: var(--white);
+            border-radius: var(--radius-xl);
+            max-width: 440px;
+            width: 100%;
+            padding: 1.85rem;
+            box-shadow: var(--shadow-lg);
+            position: relative;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 1.1rem;
+            right: 1.1rem;
+            background: var(--slate-100);
+            border: none;
+            width: 2rem;
+            height: 2rem;
+            border-radius: 50%;
+            cursor: pointer;
+            font-weight: 800;
+            color: var(--slate-600);
+        }
+
+        .admin-shell {
+            background: var(--slate-100);
+            min-height: 100vh;
+            padding-bottom: 4rem;
+        }
+
+        .admin-topbar {
+            background: var(--navy-950);
+            color: var(--white);
+            padding: 1rem 0;
+            border-bottom: 1px solid var(--navy-700);
+        }
+
+        .admin-topbar-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .admin-card {
+            background: var(--white);
+            border: 1px solid var(--slate-200);
+            border-radius: var(--radius-lg);
+            padding: 1.5rem;
+            box-shadow: var(--shadow-sm);
+            margin-top: 1.5rem;
+        }
+
+        .admin-card-dark {
+            background: var(--navy-900);
+            color: var(--white);
+            border: 1px solid var(--navy-700);
+            border-radius: var(--radius-lg);
+            padding: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .kpi-card {
+            background: var(--white);
+            border: 1px solid var(--slate-200);
+            border-radius: var(--radius-lg);
+            padding: 1.25rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .kpi-val {
+            font-size: 1.75rem;
+            font-weight: 800;
+            color: var(--navy-900);
+            margin: 0.35rem 0;
+        }
+
+        .perm-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.85rem;
+            margin-top: 1rem;
+        }
+
+        .perm-item {
+            background: var(--navy-800);
+            border: 1px solid var(--navy-700);
+            border-radius: var(--radius-md);
+            padding: 0.9rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 0.75rem;
+            cursor: pointer;
+        }
+
+        .perm-item input {
+            width: 1.15rem;
+            height: 1.15rem;
+            accent-color: var(--emerald-500);
+            margin-top: 0.15rem;
+        }
+
+        .admin-split-2 {
+            display: grid;
+            grid-template-columns: 1fr 1.45fr;
+            gap: 1.5rem;
+        }
+
+        .table-wrap {
+            width: 100%;
+            overflow-x: auto;
+            margin-top: 1rem;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.84rem;
+            text-align: left;
+        }
+
+        th {
+            padding: 0.7rem 0.65rem;
+            border-bottom: 2px solid var(--slate-200);
+            color: var(--slate-500);
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+
+        td {
+            padding: 0.75rem 0.65rem;
+            border-bottom: 1px solid var(--slate-100);
+            vertical-align: middle;
+        }
+
+        tr:hover td {
+            background: var(--slate-50);
+        }
+
+        /* =====================================================================
+           TOAST & FOOTER
+           ===================================================================== */
+        .toast-stack {
+            position: fixed;
+            bottom: 1.25rem;
+            right: 1.25rem;
+            z-index: 80;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            max-width: 360px;
+            width: calc(100% - 2.5rem);
+            pointer-events: none;
+        }
+
+        .toast {
+            pointer-events: auto;
+            background: var(--navy-900);
+            color: var(--white);
+            padding: 0.85rem 1rem;
+            border-radius: var(--radius-md);
+            border-left: 4px solid var(--emerald-500);
+            box-shadow: var(--shadow-lg);
+            font-size: 0.84rem;
+            font-weight: 600;
+        }
+
+        .toast.error { border-left-color: var(--rose-600); }
+        .toast.info { border-left-color: var(--gold-400); }
+
+        .site-footer {
+            margin-top: auto;
+            background: var(--navy-950);
+            color: var(--slate-400);
+            padding: 1.75rem 0;
+            border-top: 1px solid var(--navy-800);
+            font-size: 0.82rem;
+        }
+
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        /* =====================================================================
+           RESPONSIVE BREAKPOINTS
+           ===================================================================== */
+        @media (max-width: 960px) {
+            .hero-grid,
+            .booking-wrapper,
+            .admin-split-2 {
+                grid-template-columns: 1fr;
+            }
+            .grid-3, .grid-4 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 640px) {
+            .grid-3, .grid-4, .pay-numbers-grid, .form-row-2, .perm-grid {
+                grid-template-columns: 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+            .booking-form-side, .booking-summary-side {
+                padding: 1.35rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Toast Notifications -->
+    <div id="toast-stack" class="toast-stack"></div>
+
+    <!-- Top Academic Schedule Strip -->
+    <div class="top-strip">
+        8-Week Holiday Intensive: 7th December 2026 – 29th January 2027 • Senior 1 to Senior 6 (S.1 – S.6)
+    </div>
+
+    <!-- Sticky Navigation Header -->
+    <header class="site-header" id="site-header">
+        <div class="container header-inner">
+            <a href="#top" class="brand">
+                <div class="brand-icon">Z</div>
+                <div>
+                    <span class="brand-title">Zaza Online & Physical Coaching Program</span>
+                    <span class="brand-sub">Dec 7, 2026 – Jan 29, 2027 • Daily Science & Math Clinics</span>
+                </div>
+            </a>
+
+            <nav class="nav-links">
+                <a href="#timetable">Daily Timetable</a>
+                <a href="#registration">Registration & Fee Calculator</a>
+                <a href="#student-portal">Student Live Portal</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#student-portal" class="btn btn-emerald btn-sm">Student Live Portal</a>
+                <button type="button" class="btn btn-outline-light btn-sm" onclick="openAdminModal()" title="Private Admin Portal">
+                    &#128274; Admin Portal
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- =========================================================================
+         PUBLIC PORTAL VIEW
+         ========================================================================= -->
+    <main id="public-portal">
+        <!-- 1. HERO & LIVE COUNTDOWN -->
+        <section class="hero" id="top">
+            <div class="container hero-grid">
+                <div>
+                    <div class="hero-pill">
+                        <span>&#9679;</span> Competency-Based Science & Mathematics Holiday Clinics
+                    </div>
+                    <h1>Zaza Online & Physical <span>Coaching Program</span></h1>
+                    <p>
+                        Daily interactive holiday clinics in <strong>O-Level Biology</strong>, <strong>A-Level Chemistry</strong>, and <strong>A-Level Mathematics</strong>. Attend online at <strong>3,000 UGX per session</strong> or join our physical coaching station packages from <strong>7th December 2026 to 29th January 2027</strong>.
+                    </p>
+
+                    <div class="hero-tags">
+                        <div class="hero-tag">Online Live: <strong>3,000 UGX / Session</strong></div>
+                        <div class="hero-tag">Physical Daily: <strong>5,000 UGX / Day</strong></div>
+                        <div class="hero-tag">Classes: <strong>S.1 – S.6</strong></div>
+                    </div>
+
+                    <div class="hero-cta">
+                        <a href="#registration" class="btn btn-emerald">Register & Calculate Fees &rarr;</a>
+                        <a href="#student-portal" class="btn btn-outline-light">Enter Student Live Portal</a>
+                    </div>
+                </div>
+
+                <!-- Live Countdown Card -->
+                <div class="countdown-card">
+                    <div class="countdown-header">
+                        <span class="badge badge-gold" id="cd-status-badge">Program Kick-Off Countdown</span>
+                        <span style="font-size:0.75rem; color:var(--slate-400); font-weight:700;">EAT (UTC+3)</span>
+                    </div>
+                    <h2 style="font-size:1.35rem; font-weight:800;" id="cd-heading">Starts December 7, 2026 at 09:00 AM</h2>
+                    <p style="font-size:0.82rem; color:var(--slate-400); margin-top:0.2rem;">
+                        Full 8-week intensive running through January 29, 2027.
+                    </p>
+
+                    <div class="countdown-boxes" id="cd-grid">
+                        <div class="cd-box">
+                            <span class="cd-num" id="cd-days">00</span>
+                            <span class="cd-lbl">Days</span>
+                        </div>
+                        <div class="cd-box">
+                            <span class="cd-num" id="cd-hours">00</span>
+                            <span class="cd-lbl">Hours</span>
+                        </div>
+                        <div class="cd-box">
+                            <span class="cd-num" id="cd-minutes">00</span>
+                            <span class="cd-lbl">Minutes</span>
+                        </div>
+                        <div class="cd-box">
+                            <span class="cd-num" id="cd-seconds">00</span>
+                            <span class="cd-lbl">Seconds</span>
+                        </div>
+                    </div>
+
+                    <div id="cd-live-msg" class="hidden" style="background:rgba(16,185,129,0.2); border:1px solid var(--emerald-500); border-radius:0.75rem; padding:0.9rem; text-align:center; margin:1rem 0;">
+                        <strong style="color:#6ee7b7; font-size:1.05rem;">&#9679; Program Is Now Live!</strong>
+                        <p style="font-size:0.8rem; color:var(--slate-200); margin-top:0.2rem;">Daily clinics are running from 9:00 AM to 9:00 PM EAT.</p>
+                    </div>
+
+                    <div class="timeline-box">
+                        <div class="timeline-row">
+                            <span style="color:var(--slate-400);">Start Date:</span>
+                            <strong>Monday, 7th December 2026 (09:00 AM)</strong>
+                        </div>
+                        <div class="timeline-row">
+                            <span style="color:var(--slate-400);">Closing Date:</span>
+                            <strong>Friday, 29th January 2027</strong>
+                        </div>
+                        <div class="timeline-row">
+                            <span style="color:var(--slate-400);">Official Payment Lines:</span>
+                            <strong style="color:var(--emerald-500);">MTN 0764 455 222 | Airtel 0701 900 522</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. DAILY CLINIC TIMETABLE -->
+        <section class="section" id="timetable">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-kicker">Daily Clinic Timetable</span>
+                    <h2 class="section-title">Three Daily Focused Live Clinics</h2>
+                    <p class="section-desc">
+                        Held daily from 7th December 2026 to 29th January 2027. Each online clinic session is paid separately at <strong>3,000 UGX / session</strong>, or attend physically at <strong>5,000 UGX / day</strong>.
+                    </p>
+                </div>
+
+                <div class="grid-3">
+                    <!-- Morning Clinic -->
+                    <article class="clinic-card morning">
+                        <div>
+                            <div style="display:flex; justify-content:space-between; align-items:center;">
+                                <span class="badge badge-gold">Morning Clinic Live</span>
+                                <span style="font-size:0.75rem; font-weight:700; color:var(--slate-500);">Daily</span>
+                            </div>
+                            <div class="clinic-time">9:00 AM – 11:00 AM</div>
+                            <div class="clinic-subject">O-Level Biology</div>
+                            <p style="font-size:0.88rem; color:var(--slate-600);">
+                                Competency-based curriculum mastery, practical biology item drills, diagrams, and structured UNEB preparation for Senior 1 to Senior 4 learners.
+                            </p>
+                        </div>
+                        <div class="clinic-meta">
+                            <span>Online: 3,000 UGX / session</span>
+                            <span>Physical: 5,000 UGX / day</span>
+                        </div>
+                    </article>
+
+                    <!-- Afternoon Clinic -->
+                    <article class="clinic-card">
+                        <div>
+                            <div style="display:flex; justify-content:space-between; align-items:center;">
+                                <span class="badge badge-emerald">Afternoon Clinic Live</span>
+                                <span style="font-size:0.75rem; font-weight:700; color:var(--slate-500);">Daily</span>
+                            </div>
+                            <div class="clinic-time">2:00 PM – 4:00 PM</div>
+                            <div class="clinic-subject">A-Level Chemistry</div>
+                            <p style="font-size:0.88rem; color:var(--slate-600);">
+                                Deep-dive Physical, Inorganic, and Organic Chemistry tutorials, reaction mechanisms, and exam problem-solving for S.5 & S.6 candidates.
+                            </p>
+                        </div>
+                        <div class="clinic-meta">
+                            <span>Online: 3,000 UGX / session</span>
+                            <span>Physical: 5,000 UGX / day</span>
+                        </div>
+                    </article>
+
+                    <!-- Evening / Night Clinic -->
+                    <article class="clinic-card evening">
+                        <div>
+                            <div style="display:flex; justify-content:space-between; align-items:center;">
+                                <span class="badge badge-slate">Evening / Night Clinic Live</span>
+                                <span style="font-size:0.75rem; font-weight:700; color:var(--slate-500);">Daily</span>
+                            </div>
+                            <div class="clinic-time">7:00 PM – 9:00 PM</div>
+                            <div class="clinic-subject">A-Level Mathematics</div>
+                            <p style="font-size:0.88rem; color:var(--slate-600);">
+                                Pure Mathematics, Mechanics, and Statistics intensive coaching with step-by-step worked solutions for Senior 5 and Senior 6 students.
+                            </p>
+                        </div>
+                        <div class="clinic-meta">
+                            <span>Online: 3,000 UGX / session</span>
+                            <span>Physical: 5,000 UGX / day</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. STUDENT REGISTRATION, FEE CALCULATOR & PAYMENT CHANNELS -->
+        <section class="section section-alt" id="registration">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-kicker">Fee Structures & Enrollment</span>
+                    <h2 class="section-title">Physical Coaching Packages & Online Fee Calculator</h2>
+                    <p class="section-desc">
+                        Pay per session online (<strong>3,000 UGX</strong> per clinic) or save with our Physical Coaching Station packages below.
+                    </p>
+                </div>
+
+                <!-- Physical Coaching Packages Row -->
+                <div class="grid-4">
+                    <div class="pkg-card">
+                        <div>
+                            <span class="badge badge-slate">Physical Station</span>
+                            <h3 style="font-size:1.05rem; font-weight:800; margin-top:0.6rem;">Daily Physical Session</h3>
+                            <div class="pkg-price">5,000 <span style="font-size:0.8rem; font-weight:600; color:var(--slate-500);">UGX / day</span></div>
+                            <p style="font-size:0.82rem; color:var(--slate-600);">Full single-day physical attendance at the Zaza coaching center.</p>
+                        </div>
+                        <button type="button" class="btn btn-outline-slate btn-sm" style="margin-top:1rem; width:100%;" onclick="choosePhysicalPkg('5000')">
+                            Select Daily (5,000 UGX)
+                        </button>
+                    </div>
+
+                    <div class="pkg-card">
+                        <div>
+                            <div style="display:flex; justify-content:space-between; align-items:center;">
+                                <span class="badge badge-emerald">Weekly</span>
+                                <span class="badge badge-gold">Save 1,000 UGX</span>
+                            </div>
+                            <h3 style="font-size:1.05rem; font-weight:800; margin-top:0.6rem;">Weekly Physical Package</h3>
+                            <div class="pkg-price">14,000 <span style="font-size:0.8rem; font-weight:600; color:var(--slate-500);">UGX / week</span></div>
+                            <p style="font-size:0.82rem; color:var(--slate-600);">Full week physical station pass with an instant 1,000 UGX discount.</p>
+                        </div>
+                        <button type="button" class="btn btn-outline-slate btn-sm" style="margin-top:1rem; width:100%;" onclick="choosePhysicalPkg('14000')">
+                            Select Weekly (14,000 UGX)
+                        </button>
+                    </div>
+
+                    <div class="pkg-card">
+                        <div>
+                            <div style="display:flex; justify-content:space-between; align-items:center;">
+                                <span class="badge badge-emerald">Monthly</span>
+                                <span class="badge badge-gold">Save 4,000 UGX</span>
+                            </div>
+                            <h3 style="font-size:1.05rem; font-weight:800; margin-top:0.6rem;">Monthly Physical Package</h3>
+                            <div class="pkg-price">56,000 <span style="font-size:0.8rem; font-weight:600; color:var(--slate-500);">UGX / month</span></div>
+                            <p style="font-size:0.82rem; color:var(--slate-600);">Four weeks of physical coaching sessions saving 4,000 UGX.</p>
+                        </div>
+                        <button type="button" class="btn btn-outline-slate btn-sm" style="margin-top:1rem; width:100%;" onclick="choosePhysicalPkg('56000')">
+                            Select Monthly (56,000 UGX)
+                        </button>
+                    </div>
+
+                    <div class="pkg-card featured">
+                        <div>
+                            <div style="display:flex; justify-content:space-between; align-items:center;">
+                                <span class="badge badge-gold">Best Value • 8 Weeks</span>
+                            </div>
+                            <h3 style="font-size:1.05rem; font-weight:800; margin-top:0.6rem;">Full 8-Week Program</h3>
+                            <div class="pkg-price">100,000 <span style="font-size:0.8rem; font-weight:600; color:var(--slate-300);">UGX total</span></div>
+                            <p style="font-size:0.82rem; color:var(--slate-300);">Complete Dec 7, 2026 – Jan 29, 2027 physical program access.</p>
+                        </div>
+                        <button type="button" class="btn btn-gold btn-sm" style="margin-top:1rem; width:100%;" onclick="choosePhysicalPkg('100000')">
+                            Select 8-Week (100,000 UGX)
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Registration & Interactive Fee Calculator -->
+                <div class="booking-wrapper" id="calculator-box">
+                    <div class="booking-form-side">
+                        <h3 style="font-size:1.35rem; font-weight:800; color:var(--navy-900); margin-bottom:0.25rem;">
+                            Student Registration & Payment Claim
+                        </h3>
+                        <p style="font-size:0.85rem; color:var(--slate-500); margin-bottom:1.25rem;">
+                            Complete your details, pay via MTN or Airtel Mobile Money, and submit for instant admin verification.
+                        </p>
+
+                        <!-- Official Payment Numbers & WhatsApp Box -->
+                        <div class="payment-banner">
+                            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
+                                <strong style="font-size:0.8rem; text-transform:uppercase; color:var(--emerald-700);">
+                                    Official Mobile Money & WhatsApp Payment Numbers
+                                </strong>
+                                <span style="font-size:0.75rem; font-weight:700; color:var(--slate-600);">Zaza Coaching Program</span>
+                            </div>
+
+                            <div class="pay-numbers-grid">
+                                <div class="pay-num-box">
+                                    <div>
+                                        <span class="badge badge-gold" style="font-size:0.65rem;">MTN Mobile Money</span>
+                                        <div class="mono" style="font-weight:800; font-size:1rem; color:var(--navy-900); margin-top:0.2rem;">0764 455 222</div>
+                                    </div>
+                                    <button type="button" class="btn btn-outline-slate btn-sm" onclick="copyText('0764455222', 'MTN Mobile Money (0764 455 222)')">Copy</button>
+                                </div>
+
+                                <div class="pay-num-box">
+                                    <div>
+                                        <span class="badge badge-rose" style="font-size:0.65rem;">Airtel Money</span>
+                                        <div class="mono" style="font-weight:800; font-size:1rem; color:var(--navy-900); margin-top:0.2rem;">0701 900 522</div>
+                                    </div>
+                                    <button type="button" class="btn btn-outline-slate btn-sm" onclick="copyText('0701900522', 'Airtel Money (0701 900 522)')">Copy</button>
+                                </div>
+                            </div>
+
+                            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.75rem; margin-top:0.5rem; font-size:0.82rem;">
+                                <span>WhatsApp Receipt & Support: <strong class="mono">0764 455 222</strong></span>
+                                <a id="wa-prefill-btn" href="https://wa.me/256764455222" target="_blank" rel="noopener noreferrer" class="btn btn-emerald btn-sm">
+                                    Send Receipt on WhatsApp
+                                </a>
+                            </div>
+                        </div>
+
+                        <form id="reg-form" onsubmit="submitRegistrationClaim(event)">
+                            <div class="form-row-2">
+                                <div class="form-group">
+                                    <label class="form-label" for="reg-name">Student Full Name *</label>
+                                    <input type="text" id="reg-name" class="form-control" required placeholder="e.g., Namukasa Sarah" oninput="recalculateFee()">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="reg-class">Student Class *</label>
+                                    <select id="reg-class" class="form-control" required onchange="recalculateFee()">
+                                        <option value="Senior One (S.1)">Senior One (S.1)</option>
+                                        <option value="Senior Two (S.2)">Senior Two (S.2)</option>
+                                        <option value="Senior Three (S.3)">Senior Three (S.3)</option>
+                                        <option value="Senior Four (S.4)" selected>Senior Four (S.4)</option>
+                                        <option value="Senior Five (S.5)">Senior Five (S.5)</option>
+                                        <option value="Senior Six (S.6)">Senior Six (S.6)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-row-2">
+                                <div class="form-group">
+                                    <label class="form-label" for="reg-phone">Phone / WhatsApp Number *</label>
+                                    <input type="tel" id="reg-phone" class="form-control" required placeholder="e.g., 0772 123456">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Attendance Mode *</label>
+                                    <div class="mode-switch">
+                                        <button type="button" id="btn-mode-online" class="mode-btn active" onclick="setAttendanceMode('online')">
+                                            Online Live (3,000/sess)
+                                        </button>
+                                        <button type="button" id="btn-mode-physical" class="mode-btn" onclick="setAttendanceMode('physical')">
+                                            Physical Coaching
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Online Checkboxes -->
+                            <div id="panel-online-clinics" class="option-panel">
+                                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.25rem;">
+                                    <span class="form-label" style="margin:0;">Select Online Live Sessions (Each Paid Separately)</span>
+                                    <span style="font-size:0.75rem; font-weight:700; color:var(--emerald-700);">3,000 UGX / session</span>
+                                </div>
+
+                                <label class="clinic-check-row">
+                                    <div class="clinic-check-left">
+                                        <input type="checkbox" class="online-clinic-cb" value="morning" checked onchange="recalculateFee()">
+                                        <div>
+                                            <strong style="font-size:0.88rem; display:block;">Morning Clinic Live: O-Level Biology</strong>
+                                            <span style="font-size:0.76rem; color:var(--slate-500);">9:00 AM – 11:00 AM Daily</span>
+                                        </div>
+                                    </div>
+                                    <span style="font-weight:800; font-size:0.8rem; color:var(--emerald-700);">3,000 UGX</span>
+                                </label>
+
+                                <label class="clinic-check-row">
+                                    <div class="clinic-check-left">
+                                        <input type="checkbox" class="online-clinic-cb" value="afternoon" onchange="recalculateFee()">
+                                        <div>
+                                            <strong style="font-size:0.88rem; display:block;">Afternoon Clinic Live: A-Level Chemistry</strong>
+                                            <span style="font-size:0.76rem; color:var(--slate-500);">2:00 PM – 4:00 PM Daily</span>
+                                        </div>
+                                    </div>
+                                    <span style="font-weight:800; font-size:0.8rem; color:var(--emerald-700);">3,000 UGX</span>
+                                </label>
+
+                                <label class="clinic-check-row">
+                                    <div class="clinic-check-left">
+                                        <input type="checkbox" class="online-clinic-cb" value="evening" onchange="recalculateFee()">
+                                        <div>
+                                            <strong style="font-size:0.88rem; display:block;">Evening / Night Clinic Live: A-Level Mathematics</strong>
+                                            <span style="font-size:0.76rem; color:var(--slate-500);">7:00 PM – 9:00 PM Daily</span>
+                                        </div>
+                                    </div>
+                                    <span style="font-weight:800; font-size:0.8rem; color:var(--emerald-700);">3,000 UGX</span>
+                                </label>
+                            </div>
+
+                            <!-- Physical Packages Dropdown -->
+                            <div id="panel-physical-packages" class="option-panel hidden">
+                                <label class="form-label" for="reg-physical-pkg">Select Physical Coaching Package</label>
+                                <select id="reg-physical-pkg" class="form-control" onchange="recalculateFee()">
+                                    <option value="5000" data-desc="Daily Physical Session (5,000 UGX)">Daily Physical Session — 5,000 UGX</option>
+                                    <option value="14000" data-desc="Weekly Physical Package (14,000 UGX • Save 1,000 UGX)">Weekly Physical Package — 14,000 UGX (Save 1,000 UGX)</option>
+                                    <option value="56000" data-desc="Monthly Physical Package (56,000 UGX • Save 4,000 UGX)">Monthly Physical Package — 56,000 UGX (Save 4,000 UGX)</option>
+                                    <option value="100000" data-desc="Full 8-Week Program: Dec 7 – Jan 29 (100,000 UGX)">Full 8-Week Program (Dec 7 – Jan 29) — 100,000 UGX</option>
+                                </select>
+                            </div>
+
+                            <div class="form-row-2">
+                                <div class="form-group">
+                                    <label class="form-label" for="reg-channel">Payment Channel Used *</label>
+                                    <select id="reg-channel" class="form-control">
+                                        <option value="MTN Mobile Money (0764 455 222)">MTN Mobile Money (0764 455 222)</option>
+                                        <option value="Airtel Money (0701 900 522)">Airtel Money (0701 900 522)</option>
+                                        <option value="Physical Station Cash">Physical Station Cash</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="reg-txid">Mobile Money Transaction ID / Ref *</label>
+                                    <input type="text" id="reg-txid" class="form-control" required placeholder="e.g., MTN-8849201">
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-emerald" style="width:100%; padding:0.9rem;">
+                                Submit Registration & Payment Claim
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Right Live Fee Computation Summary -->
+                    <div class="booking-summary-side">
+                        <div>
+                            <span style="font-size:0.75rem; font-weight:800; text-transform:uppercase; letter-spacing:0.08em; color:var(--emerald-500);">
+                                Live Fee Summary
+                            </span>
+                            <h4 style="font-size:1.35rem; font-weight:800; margin-top:0.25rem;">Computed Amount</h4>
+
+                            <div style="margin-top:1.1rem; font-size:0.85rem; display:grid; gap:0.5rem;">
+                                <div style="display:flex; justify-content:space-between;">
+                                    <span style="color:var(--slate-400);">Mode:</span>
+                                    <strong id="sum-mode">Online Live Sessions</strong>
+                                </div>
+                                <div style="display:flex; justify-content:space-between;">
+                                    <span style="color:var(--slate-400);">Selection:</span>
+                                    <strong id="sum-count" style="color:var(--emerald-500);">1 Session Selected</strong>
+                                </div>
+                            </div>
+
+                            <div class="summary-list-box" id="sum-items">
+                                <div>• Morning Clinic Live: O-Level Biology (3,000 UGX)</div>
+                            </div>
+
+                            <div style="margin-top:1.25rem;">
+                                <span style="font-size:0.75rem; text-transform:uppercase; color:var(--slate-400); display:block;">Total Payable</span>
+                                <div style="display:flex; align-items:baseline; gap:0.4rem; margin-top:0.25rem;">
+                                    <span class="summary-total-num" id="sum-total">3,000</span>
+                                    <span style="font-weight:700; color:var(--slate-300);">UGX</span>
+                                </div>
+                                <p id="sum-formula" style="font-size:0.8rem; color:var(--emerald-500); margin-top:0.35rem;">
+                                    1 session × 3,000 UGX = 3,000 UGX
+                                </p>
+                            </div>
+                        </div>
+
+                        <div style="background:var(--navy-800); border:1px solid var(--navy-700); border-radius:var(--radius-md); padding:1rem; font-size:0.8rem; color:var(--slate-300); margin-top:1.5rem;">
+                            <strong style="color:var(--white); display:block; margin-bottom:0.35rem;">Next Steps After Payment:</strong>
+                            1. Send exact amount to <strong>MTN 0764 455 222</strong> or <strong>Airtel 0701 900 522</strong>.<br>
+                            2. Submit your claim here (or via WhatsApp <strong>0764 455 222</strong>).<br>
+                            3. Once confirmed by Admin, enter your <strong>Online Access Code</strong> below to join Google Meet Live.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. STUDENT LIVE STREAM PORTAL (GOOGLE MEET & GOOGLE CALENDAR) -->
+        <section class="section" id="student-portal">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-kicker">Student Live Stream Portal</span>
+                    <h2 class="section-title">Enter Online Access Code to Join Google Meet Live</h2>
+                    <p class="section-desc">
+                        Log in with your Name, Class (<strong>S.1 – S.6</strong>), and Admin-issued <strong>Online Access Code</strong> to unlock your paid clinic live stream and Google Calendar reminders.
+                    </p>
+                </div>
+
+                <!-- Student Login Box -->
+                <div id="student-login-box" class="portal-login-card">
+                    <form onsubmit="handleStudentPortalLogin(event)">
+                        <div class="form-group">
+                            <label class="form-label" for="stu-name">Student Full Name *</label>
+                            <input type="text" id="stu-name" class="form-control" required placeholder="Enter your full name">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="stu-class">Select Class (S.1 – S.6) *</label>
+                            <select id="stu-class" class="form-control" required>
+                                <option value="Senior One (S.1)">Senior One (S.1)</option>
+                                <option value="Senior Two (S.2)">Senior Two (S.2)</option>
+                                <option value="Senior Three (S.3)">Senior Three (S.3)</option>
+                                <option value="Senior Four (S.4)" selected>Senior Four (S.4)</option>
+                                <option value="Senior Five (S.5)">Senior Five (S.5)</option>
+                                <option value="Senior Six (S.6)">Senior Six (S.6)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="stu-code">Admin-Issued Online Access Code *</label>
+                            <input type="text" id="stu-code" class="form-control mono" style="text-transform:uppercase; letter-spacing:0.06em;" required placeholder="Enter your Online Access Code">
+                            <span style="font-size:0.75rem; color:var(--slate-500); display:block; margin-top:0.35rem;">
+                                Access codes are issued by Zaza Admins after confirming payment on MTN (0764 455 222) or Airtel (0701 900 522).
+                            </span>
+                        </div>
+
+                        <button type="submit" class="btn btn-navy" style="width:100%; padding:0.85rem;">
+                            Verify Code & Unlock Live Clinics
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Unlocked Classroom View (Shown after Access Code verification) -->
+                <div id="student-classroom-box" class="classroom-panel hidden">
+                    <div class="classroom-header">
+                        <div>
+                            <div style="display:flex; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.5rem;">
+                                <span class="badge badge-emerald" id="cls-student-class">Senior Four (S.4)</span>
+                                <span class="badge badge-gold mono" id="cls-student-code">CODE</span>
+                            </div>
+                            <h3 style="font-size:1.45rem; font-weight:800;" id="cls-welcome-title">Welcome, Student</h3>
+                            <p style="font-size:0.84rem; color:var(--slate-400); margin-top:0.2rem;">
+                                Your Online Access Code is verified. Click <strong>Join Google Meet Live</strong> to enter the live classroom or save to Google Calendar.
+                            </p>
+                        </div>
+                        <button type="button" class="btn btn-outline-light btn-sm" onclick="exitStudentClassroom()">
+                            Log Out of Portal
+                        </button>
+                    </div>
+
+                    <div id="unlocked-clinics-list">
+                        <!-- Dynamically rendered unlocked Google Meet clinics -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="site-footer">
+            <div class="container footer-inner">
+                <div>
+                    <strong style="color:var(--white);">Zaza Online & Physical Coaching Program</strong> • Dec 7, 2026 – Jan 29, 2027
+                </div>
+                <div>
+                    MTN & WhatsApp: <strong style="color:var(--emerald-500);">0764 455 222</strong> • Airtel: <strong style="color:#fda4af;">0701 900 522</strong>
+                </div>
+                <div>
+                    <button type="button" onclick="openAdminModal()" style="background:none; border:none; color:var(--slate-400); text-decoration:underline; cursor:pointer; font-size:0.8rem;">
+                        Private Admin Portal
+                    </button>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- =========================================================================
+         PRIVATE ADMIN SECRET CODE MODAL
+         ========================================================================= -->
+    <div id="admin-modal" class="modal-backdrop hidden">
+        <div class="modal-box">
+            <button type="button" class="modal-close" onclick="closeAdminModal()" aria-label="Close">&times;</button>
+            <div style="width:2.75rem; height:2.75rem; border-radius:0.75rem; background:var(--navy-900); color:var(--gold-300); display:flex; align-items:center; justify-content:center; font-size:1.25rem; margin-bottom:0.85rem;">
+                &#128274;
+            </div>
+            <h3 style="font-size:1.25rem; font-weight:800; color:var(--navy-900);">Private Admin Clearance</h3>
+            <p style="font-size:0.82rem; color:var(--slate-600); margin:0.35rem 0 1.1rem;">
+                Restricted to authorized Zaza Program Administrators and Coordinators. Enter your secret code to unlock the dashboard.
+            </p>
+            <form onsubmit="authenticateAdmin(event)">
+                <div class="form-group">
+                    <label class="form-label" for="admin-pass-input">Secret Admin Code</label>
+                    <input type="password" id="admin-pass-input" class="form-control mono" required placeholder="Enter secret clearance code">
+                </div>
+                <button type="submit" class="btn btn-navy" style="width:100%;">Unlock Admin Dashboard</button>
+            </form>
+            <div style="margin-top:1rem; padding-top:0.75rem; border-top:1px solid var(--slate-100); font-size:0.74rem; color:var(--slate-500);">
+                Clearance Keys: <code class="mono" style="font-weight:700;">ZAZA-MASTER-2026</code> (Overall Super Admin) • <code class="mono" style="font-weight:700;">ZAZA-COORD-2026</code> (Coordinator / Monitor)
+            </div>
+        </div>
+    </div>
+
+    <!-- =========================================================================
+         5. PRIVATE ROLE-BASED ADMIN DASHBOARD (HIDDEN UNTIL AUTHENTICATED)
+         ========================================================================= -->
+    <section id="admin-dashboard" class="admin-shell hidden">
+        <div class="admin-topbar">
+            <div class="container admin-topbar-inner">
+                <div style="display:flex; align-items:center; gap:0.75rem; flex-wrap:wrap;">
+                    <span class="badge badge-gold" id="admin-role-tag">Overall Super Admin</span>
+                    <strong style="font-size:1.1rem;">Zaza Coaching Private Command Dashboard</strong>
+                </div>
+                <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+                    <button type="button" id="btn-reset-demo" class="btn btn-outline-light btn-sm" onclick="resetDemoData()">
+                        Reset Demo Data
+                    </button>
+                    <button type="button" class="btn btn-rose btn-sm" onclick="lockAdminDashboard()">
+                        Lock & Exit Dashboard
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <!-- Coordinator Notice -->
+            <div id="coord-banner" class="hidden" style="background:var(--gold-100); border:1px solid var(--gold-400); color:#78350f; border-radius:var(--radius-md); padding:0.85rem 1rem; margin-top:1.25rem; font-size:0.84rem;">
+                <strong>Coordinator / Monitor Mode:</strong> Your access is controlled by the Overall Super Admin. Financial KPIs, fee structures, and restricted deletion controls remain hidden unless enabled by the Super Admin.
+            </div>
+
+            <!-- KPI Cards -->
+            <div class="grid-4" style="margin-top:1.5rem;">
+                <div class="kpi-card">
+                    <span style="font-size:0.72rem; font-weight:800; text-transform:uppercase; color:var(--slate-500);">Totally Paid Students</span>
+                    <div class="kpi-val" id="kpi-paid-count">0</div>
+                    <span style="font-size:0.76rem; color:var(--emerald-700); font-weight:700;">Confirmed & Cleared</span>
+                </div>
+
+                <div class="kpi-card">
+                    <span style="font-size:0.72rem; font-weight:800; text-transform:uppercase; color:var(--slate-500);">Pending Verification Claims</span>
+                    <div class="kpi-val" id="kpi-pending-count">0</div>
+                    <span style="font-size:0.76rem; color:var(--gold-500); font-weight:700;">Awaiting Admin Confirmation</span>
+                </div>
+
+                <div class="kpi-card">
+                    <span style="font-size:0.72rem; font-weight:800; text-transform:uppercase; color:var(--slate-500);">Online Access Codes</span>
+                    <div class="kpi-val" id="kpi-codes-count">0</div>
+                    <span style="font-size:0.76rem; color:var(--slate-500);" id="kpi-codes-sub">0 Active / 0 Used</span>
+                </div>
+
+                <div class="kpi-card" id="kpi-revenue-card">
+                    <span style="font-size:0.72rem; font-weight:800; text-transform:uppercase; color:var(--emerald-700);">Total Confirmed Revenue</span>
+                    <div class="kpi-val" id="kpi-revenue-total">0 UGX</div>
+                    <span style="font-size:0.76rem; color:var(--slate-500);" id="kpi-revenue-sub">Online & Physical Combined</span>
+                </div>
+            </div>
+
+            <!-- SUPER ADMIN VISIBILITY CONTROLS (Only visible to Overall Super Admin) -->
+            <div id="super-admin-controls" class="admin-card-dark">
+                <span style="font-size:0.72rem; font-weight:800; text-transform:uppercase; color:var(--gold-300); letter-spacing:0.06em;">
+                    Super Admin Visibility Controls
+                </span>
+                <h3 style="font-size:1.15rem; font-weight:800; margin-top:0.2rem;">
+                    Coordinator / Monitor Permissions (<code class="mono" style="color:var(--emerald-500);">ZAZA-COORD-2026</code>)
+                </h3>
+                <p style="font-size:0.82rem; color:var(--slate-400); margin-top:0.25rem;">
+                    Control what Coordinators & Monitors are allowed to view or execute. Saved automatically to localStorage.
+                </p>
+
+                <div class="perm-grid">
+                    <label class="perm-item">
+                        <div>
+                            <strong style="font-size:0.88rem; display:block;">Can view Total Revenue & Financial KPIs</strong>
+                            <span style="font-size:0.76rem; color:var(--slate-400);">Displays total UGX revenue & financial breakdown card.</span>
+                        </div>
+                        <input type="checkbox" id="chk-perm-revenue" onchange="savePermissions()">
+                    </label>
+
+                    <label class="perm-item">
+                        <div>
+                            <strong style="font-size:0.88rem; display:block;">Can view Fee Structure Breakdown & Paid Student Amounts</strong>
+                            <span style="font-size:0.76rem; color:var(--slate-400);">Shows exact UGX amounts & payment channels in tables.</span>
+                        </div>
+                        <input type="checkbox" id="chk-perm-fees" onchange="savePermissions()">
+                    </label>
+
+                    <label class="perm-item">
+                        <div>
+                            <strong style="font-size:0.88rem; display:block;">Can issue new Online Access Codes</strong>
+                            <span style="font-size:0.76rem; color:var(--slate-400);">Enables generating & assigning access codes to students.</span>
+                        </div>
+                        <input type="checkbox" id="chk-perm-issue" onchange="savePermissions()">
+                    </label>
+
+                    <label class="perm-item">
+                        <div>
+                            <strong style="font-size:0.88rem; display:block;">Can delete used codes & completed ledger rows</strong>
+                            <span style="font-size:0.76rem; color:var(--slate-400);">Allows purging redeemed codes and clearing paid rows.</span>
+                        </div>
+                        <input type="checkbox" id="chk-perm-delete" onchange="savePermissions()">
+                    </label>
+                </div>
+            </div>
+
+            <!-- GOOGLE MEET & GOOGLE CALENDAR CONFIGURATION PANEL -->
+            <div class="admin-card" id="meet-settings-card">
+                <span style="font-size:0.72rem; font-weight:800; text-transform:uppercase; color:var(--emerald-700);">
+                    Video Conferencing Configuration
+                </span>
+                <h3 style="font-size:1.15rem; font-weight:800; color:var(--navy-900); margin-top:0.2rem;">
+                    Google Meet & Google Calendar Links
+                </h3>
+                <p style="font-size:0.82rem; color:var(--slate-500); margin-top:0.2rem;">
+                    Configure the live Google Meet links for each daily clinic and optional Google Calendar schedule URL. Updates reflect immediately in the Student Live Stream Portal.
+                </p>
+
+                <form onsubmit="saveMeetUrls(event)" style="margin-top:1rem;">
+                    <div class="form-row-2">
+                        <div class="form-group">
+                            <label class="form-label" for="inp-meet-morning">Morning Clinic Google Meet URL (9:00 AM – 11:00 AM • Biology)</label>
+                            <input type="url" id="inp-meet-morning" class="form-control mono" required placeholder="https://meet.google.com/xxx-xxxx-xxx">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="inp-meet-afternoon">Afternoon Clinic Google Meet URL (2:00 PM – 4:00 PM • Chemistry)</label>
+                            <input type="url" id="inp-meet-afternoon" class="form-control mono" required placeholder="https://meet.google.com/xxx-xxxx-xxx">
+                        </div>
+                    </div>
+                    <div class="form-row-2">
+                        <div class="form-group">
+                            <label class="form-label" for="inp-meet-evening">Evening / Night Clinic Google Meet URL (7:00 PM – 9:00 PM • Math)</label>
+                            <input type="url" id="inp-meet-evening" class="form-control mono" required placeholder="https://meet.google.com/xxx-xxxx-xxx">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="inp-cal-url">Optional Google Calendar Booking / Schedule URL</label>
+                            <input type="url" id="inp-cal-url" class="form-control mono" placeholder="https://calendar.google.com/calendar/...">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-navy btn-sm">Save Meet Links</button>
+                </form>
+            </div>
+
+            <!-- PAYMENT VERIFICATION QUEUE -->
+            <div class="admin-card">
+                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
+                    <div>
+                        <span class="badge badge-gold">Payment Verification Queue</span>
+                        <h3 style="font-size:1.15rem; font-weight:800; color:var(--navy-900); margin-top:0.35rem;">
+                            Pending Student Registration & Payment Claims
+                        </h3>
+                        <p style="font-size:0.82rem; color:var(--slate-500);">
+                            Verify Mobile Money transaction IDs and click <strong>Confirm Payment & Issue Code</strong> to move students to the Totally Paid Students ledger.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Student & Phone</th>
+                                <th>Class</th>
+                                <th>Mode & Clinics / Package</th>
+                                <th class="fin-col">Amount</th>
+                                <th class="fin-col">Payment Ref</th>
+                                <th style="text-align:right;">Verification Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tbody-pending"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- TOTALLY PAID STUDENTS LEDGER -->
+            <div class="admin-card" style="border: 2px solid rgba(5, 150, 105, 0.3);">
+                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.75rem;">
+                    <div>
+                        <span class="badge badge-emerald">Confirmed Ledger</span>
+                        <h3 style="font-size:1.15rem; font-weight:800; color:var(--navy-900); margin-top:0.35rem;">
+                            Totally Paid Students Roster
+                        </h3>
+                        <p style="font-size:0.82rem; color:var(--slate-500);">
+                            Confirmed students across online sessions and physical coaching packages.
+                        </p>
+                    </div>
+                    <button type="button" id="btn-clear-completed" class="btn btn-rose-soft btn-sm" onclick="clearCompletedLedgers()">
+                        Clear Completed Entries
+                    </button>
+                </div>
+
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Student Name</th>
+                                <th>Class</th>
+                                <th>Clinics / Package</th>
+                                <th class="fin-col">Amount Paid</th>
+                                <th class="fin-col">Channel</th>
+                                <th>Status</th>
+                                <th class="del-col" style="text-align:right;">Cleanup</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tbody-paid"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- ONLINE ACCESS CODE GENERATOR & CLEANUP CONTROLS -->
+            <div class="admin-split-2">
+                <!-- Generator Form -->
+                <div class="admin-card" id="code-generator-card">
+                    <span style="font-size:0.72rem; font-weight:800; text-transform:uppercase; color:var(--emerald-700);">
+                        Access Code Issuance
+                    </span>
+                    <h3 style="font-size:1.15rem; font-weight:800; color:var(--navy-900); margin-top:0.2rem; margin-bottom:1rem;">
+                        Generate Online Access Code
+                    </h3>
+
+                    <form onsubmit="generateAccessCode(event)">
+                        <div class="form-group">
+                            <label class="form-label" for="gen-stu-name">Student Name *</label>
+                            <input type="text" id="gen-stu-name" class="form-control" required placeholder="e.g., Kato Brian">
+                        </div>
+
+                        <div class="form-row-2">
+                            <div class="form-group">
+                                <label class="form-label" for="gen-stu-class">Class (S.1 – S.6)</label>
+                                <select id="gen-stu-class" class="form-control">
+                                    <option value="Senior One (S.1)">Senior One (S.1)</option>
+                                    <option value="Senior Two (S.2)">Senior Two (S.2)</option>
+                                    <option value="Senior Three (S.3)">Senior Three (S.3)</option>
+                                    <option value="Senior Four (S.4)">Senior Four (S.4)</option>
+                                    <option value="Senior Five (S.5)" selected>Senior Five (S.5)</option>
+                                    <option value="Senior Six (S.6)">Senior Six (S.6)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="gen-custom-code">Custom Code (Optional)</label>
+                                <input type="text" id="gen-custom-code" class="form-control mono" style="text-transform:uppercase;" placeholder="Auto: ZAZA-XXXX">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Allowed Clinics</label>
+                            <label style="display:flex; align-items:center; gap:0.5rem; font-size:0.84rem; margin-bottom:0.4rem; cursor:pointer;">
+                                <input type="checkbox" class="gen-clinic-cb" value="morning" checked> Morning (O-Level Biology)
+                            </label>
+                            <label style="display:flex; align-items:center; gap:0.5rem; font-size:0.84rem; margin-bottom:0.4rem; cursor:pointer;">
+                                <input type="checkbox" class="gen-clinic-cb" value="afternoon"> Afternoon (A-Level Chemistry)
+                            </label>
+                            <label style="display:flex; align-items:center; gap:0.5rem; font-size:0.84rem; cursor:pointer;">
+                                <input type="checkbox" class="gen-clinic-cb" value="evening"> Evening / Night (A-Level Mathematics)
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-emerald" style="width:100%;">
+                            Generate & Assign Code
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Issued Access Codes Table -->
+                <div class="admin-card">
+                    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.75rem;">
+                        <div>
+                            <h3 style="font-size:1.15rem; font-weight:800; color:var(--navy-900);">
+                                Issued Online Access Codes
+                            </h3>
+                            <p style="font-size:0.8rem; color:var(--slate-500);">
+                                Sample demo codes pre-seeded: <code class="mono">ZAZA-BIO-101</code>, <code class="mono">ZAZA-DUO-202</code>, <code class="mono">ZAZA-ALL-303</code>.
+                            </p>
+                        </div>
+                        <button type="button" id="btn-delete-used-codes" class="btn btn-rose-soft btn-sm" onclick="deleteAllUsedCodes()">
+                            Delete All Used Codes
+                        </button>
+                    </div>
+
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Access Code & Status</th>
+                                    <th>Assigned Student</th>
+                                    <th>Allowed Clinics</th>
+                                    <th style="text-align:right;">Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="tbody-codes"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        /* =====================================================================
+           1. DATA MODELS & LOCALSTORAGE PERSISTENCE
+           ===================================================================== */
+        const STORAGE_KEY = 'zaza_coaching_program_v3';
+
+        const ADMIN_CODES = {
+            SUPER: 'ZAZA-MASTER-2026',
+            COORD: 'ZAZA-COORD-2026'
+        };
+
+        const CLINICS = {
+            morning: {
+                key: 'morning',
+                title: 'Morning Clinic Live',
+                subject: 'O-Level Biology',
+                time: '9:00 AM – 11:00 AM',
+                calStart: '20261207T090000',
+                calEnd: '20261207T110000'
+            },
+            afternoon: {
+                key: 'afternoon',
+                title: 'Afternoon Clinic Live',
+                subject: 'A-Level Chemistry',
+                time: '2:00 PM – 4:00 PM',
+                calStart: '20261207T140000',
+                calEnd: '20261207T160000'
+            },
+            evening: {
+                key: 'evening',
+                title: 'Evening / Night Clinic Live',
+                subject: 'A-Level Mathematics',
+                time: '7:00 PM – 9:00 PM',
+                calStart: '20261207T190000',
+                calEnd: '20261207T210000'
+            }
+        };
+
+        function getDefaultState() {
+            return {
+                permissions: {
+                    viewRevenue: false,
+                    viewFees: false,
+                    issueCodes: true,
+                    deleteRecords: false
+                },
+                meetConfig: {
+                    morning: 'https://meet.google.com/zaza-bio-morning',
+                    afternoon: 'https://meet.google.com/zaza-chem-afternoon',
+                    evening: 'https://meet.google.com/zaza-math-evening',
+                    calendarUrl: 'https://calendar.google.com/calendar/r'
+                },
+                accessCodes: [
+                    {
+                        code: 'ZAZA-BIO-101',
+                        studentName: 'Namukasa Sarah',
+                        studentClass: 'Senior Four (S.4)',
+                        clinics: ['morning'],
+                        status: 'Active / Unused',
+                        redeemedNote: ''
+                    },
+                    {
+                        code: 'ZAZA-DUO-202',
+                        studentName: 'Okello David',
+                        studentClass: 'Senior Six (S.6)',
+                        clinics: ['morning', 'evening'],
+                        status: 'Active / Unused',
+                        redeemedNote: ''
+                    },
+                    {
+                        code: 'ZAZA-ALL-303',
+                        studentName: 'Mugisha Daniel',
+                        studentClass: 'Senior Five (S.5)',
+                        clinics: ['morning', 'afternoon', 'evening'],
+                        status: 'Active / Unused',
+                        redeemedNote: ''
+                    }
+                ],
+                pendingClaims: [
+                    {
+                        id: 'CLM-101',
+                        name: 'Nsubuga Trevor',
+                        studentClass: 'Senior Six (S.6)',
+                        phone: '0774 882190',
+                        mode: 'Online Live',
+                        clinics: ['afternoon', 'evening'],
+                        details: '2 Sessions: A-Level Chemistry + A-Level Mathematics',
+                        amount: 6000,
+                        channel: 'MTN Mobile Money (0764 455 222)',
+                        txId: 'MTN-77492018'
+                    },
+                    {
+                        id: 'CLM-102',
+                        name: 'Atuhaire Grace',
+                        studentClass: 'Senior Three (S.3)',
+                        phone: '0705 339104',
+                        mode: 'Physical Coaching',
+                        clinics: [],
+                        details: 'Weekly Physical Package (14,000 UGX • Save 1,000 UGX)',
+                        amount: 14000,
+                        channel: 'Airtel Money (0701 900 522)',
+                        txId: 'AIRTEL-991042'
+                    }
+                ],
+                paidStudents: [
+                    {
+                        id: 'PAY-201',
+                        name: 'Namukasa Sarah',
+                        studentClass: 'Senior Four (S.4)',
+                        details: 'Online Live: Morning Clinic (O-Level Biology)',
+                        amount: 3000,
+                        channel: 'MTN (0764 455 222)',
+                        status: 'Completed / Totally Paid',
+                        issuedCode: 'ZAZA-BIO-101'
+                    },
+                    {
+                        id: 'PAY-202',
+                        name: 'Okello David',
+                        studentClass: 'Senior Six (S.6)',
+                        details: 'Online Live: Morning Biology + Evening Mathematics',
+                        amount: 6000,
+                        channel: 'Airtel (0701 900 522)',
+                        status: 'Completed / Totally Paid',
+                        issuedCode: 'ZAZA-DUO-202'
+                    },
+                    {
+                        id: 'PAY-203',
+                        name: 'Mugisha Daniel',
+                        studentClass: 'Senior Five (S.5)',
+                        details: 'Physical Coaching: Full 8-Week Program (Dec 7 – Jan 29)',
+                        amount: 100000,
+                        channel: 'MTN (0764 455 222)',
+                        status: 'Completed / Totally Paid',
+                        issuedCode: 'ZAZA-ALL-303'
+                    }
+                ]
+            };
+        }
+
+        function loadState() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY);
+                if (!raw) return getDefaultState();
+                return JSON.parse(raw);
+            } catch (err) {
+                return getDefaultState();
+            }
+        }
+
+        let appState = loadState();
+        let activeAdminRole = null; // 'SUPER' | 'COORD' | null
+        let selectedMode = 'online';
+
+        function saveState() {
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+            } catch (err) {
+                showToast('Could not persist to localStorage.', 'error');
+            }
+        }
+
+        /* =====================================================================
+           2. LIVE COUNTDOWN TIMER (DECEMBER 7, 2026 AT 09:00:00 EAT / UTC+3)
+           ===================================================================== */
+        function startCountdown() {
+            const kickoff = new Date('2026-12-07T09:00:00+03:00').getTime();
+
+            function update() {
+                const diff = kickoff - Date.now();
+                if (diff <= 0) {
+                    document.getElementById('cd-grid').classList.add('hidden');
+                    document.getElementById('cd-live-msg').classList.remove('hidden');
+                    document.getElementById('cd-status-badge').textContent = 'Sessions Running Daily';
+                    document.getElementById('cd-heading').textContent = 'Zaza Clinics Are Live Now!';
+                    return;
+                }
+
+                const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+                document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+                document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+                document.getElementById('cd-minutes').textContent = String(minutes).padStart(2, '0');
+                document.getElementById('cd-seconds').textContent = String(seconds).padStart(2, '0');
+            }
+
+            update();
+            setInterval(update, 1000);
+        }
+
+        /* =====================================================================
+           3. STUDENT REGISTRATION, FEE CALCULATOR & WHATSAPP PRE-FILL
+           ===================================================================== */
+        function setAttendanceMode(mode) {
+            selectedMode = mode;
+            const btnOnline = document.getElementById('btn-mode-online');
+            const btnPhysical = document.getElementById('btn-mode-physical');
+            const panelOnline = document.getElementById('panel-online-clinics');
+            const panelPhysical = document.getElementById('panel-physical-packages');
+
+            if (mode === 'online') {
+                btnOnline.classList.add('active');
+                btnPhysical.classList.remove('active');
+                panelOnline.classList.remove('hidden');
+                panelPhysical.classList.add('hidden');
+            } else {
+                btnPhysical.classList.add('active');
+                btnOnline.classList.remove('active');
+                panelPhysical.classList.remove('hidden');
+                panelOnline.classList.add('hidden');
+            }
+            recalculateFee();
+        }
+
+        function choosePhysicalPkg(val) {
+            setAttendanceMode('physical');
+            document.getElementById('reg-physical-pkg').value = val;
+            recalculateFee();
+            document.getElementById('calculator-box').scrollIntoView({ behavior: 'smooth' });
+            showToast(`Selected Physical Package (${Number(val).toLocaleString()} UGX)`, 'info');
+        }
+
+        function recalculateFee() {
+            const stuName = document.getElementById('reg-name').value.trim() || 'Student';
+            const stuClass = document.getElementById('reg-class').value;
+
+            const sumMode = document.getElementById('sum-mode');
+            const sumCount = document.getElementById('sum-count');
+            const sumItems = document.getElementById('sum-items');
+            const sumTotal = document.getElementById('sum-total');
+            const sumFormula = document.getElementById('sum-formula');
+            const waBtn = document.getElementById('wa-prefill-btn');
+
+            let total = 0;
+            let selectionText = '';
+
+            if (selectedMode === 'online') {
+                const checked = Array.from(document.querySelectorAll('.online-clinic-cb:checked'));
+                const count = checked.length;
+                total = count * 3000;
+
+                sumMode.textContent = 'Online Live Sessions';
+                sumCount.textContent = `${count} Session${count === 1 ? '' : 's'} Selected`;
+                sumTotal.textContent = total.toLocaleString();
+
+                if (count === 0) {
+                    sumItems.innerHTML = '<div style="color:#fda4af;">Please select at least 1 online clinic session.</div>';
+                    sumFormula.textContent = '0 sessions selected = 0 UGX';
+                    selectionText = 'None selected';
+                } else {
+                    sumItems.innerHTML = checked.map(cb => {
+                        const c = CLINICS[cb.value];
+                        return `<div>• ${c.title}: ${c.subject} (${c.time}) — 3,000 UGX</div>`;
+                    }).join('');
+                    sumFormula.textContent = `${count} session${count === 1 ? '' : 's'} × 3,000 UGX = ${total.toLocaleString()} UGX`;
+                    selectionText = checked.map(cb => `${CLINICS[cb.value].title} (${CLINICS[cb.value].subject})`).join(', ');
+                }
+            } else {
+                const sel = document.getElementById('reg-physical-pkg');
+                total = parseInt(sel.value, 10);
+                const desc = sel.options[sel.selectedIndex].getAttribute('data-desc');
+
+                sumMode.textContent = 'Physical Coaching';
+                sumCount.textContent = '1 Physical Package';
+                sumItems.innerHTML = `<div>• ${desc}</div>`;
+                sumTotal.textContent = total.toLocaleString();
+                sumFormula.textContent = 'Physical coaching station package selected.';
+                selectionText = desc;
+            }
+
+            const waMsg = `Hello Zaza Coaching Admin, I am submitting my payment receipt for confirmation:\n• Student Name: ${stuName}\n• Class: ${stuClass}\n• Selection: ${selectionText}\n• Total Paid: ${total.toLocaleString()} UGX`;
+            waBtn.href = `https://wa.me/256764455222?text=${encodeURIComponent(waMsg)}`;
+        }
+
+        function submitRegistrationClaim(e) {
+            e.preventDefault();
+            const name = document.getElementById('reg-name').value.trim();
+            const studentClass = document.getElementById('reg-class').value;
+            const phone = document.getElementById('reg-phone').value.trim();
+            const channel = document.getElementById('reg-channel').value;
+            const txId = document.getElementById('reg-txid').value.trim().toUpperCase();
+
+            let amount = 0;
+            let details = '';
+            let clinics = [];
+
+            if (selectedMode === 'online') {
+                const checked = Array.from(document.querySelectorAll('.online-clinic-cb:checked'));
+                if (checked.length === 0) {
+                    showToast('Select at least one online clinic session before submitting.', 'error');
+                    return;
+                }
+                clinics = checked.map(cb => cb.value);
+                amount = clinics.length * 3000;
+                details = `${clinics.length} Session(s): ${clinics.map(k => CLINICS[k].subject).join(' + ')}`;
+            } else {
+                const sel = document.getElementById('reg-physical-pkg');
+                amount = parseInt(sel.value, 10);
+                details = sel.options[sel.selectedIndex].getAttribute('data-desc');
+            }
+
+            appState.pendingClaims.unshift({
+                id: 'CLM-' + Math.floor(100 + Math.random() * 900),
+                name,
+                studentClass,
+                phone,
+                mode: selectedMode === 'online' ? 'Online Live' : 'Physical Coaching',
+                clinics,
+                details,
+                amount,
+                channel,
+                txId
+            });
+
+            saveState();
+            e.target.reset();
+            setAttendanceMode('online');
+            showToast(`Registration & payment claim (${amount.toLocaleString()} UGX) submitted for ${name}!`, 'success');
+        }
+
+        /* =====================================================================
+           4. STUDENT LIVE STREAM PORTAL (GOOGLE MEET & GOOGLE CALENDAR)
+           ===================================================================== */
+        function createGoogleCalendarLink(clinicObj, meetUrl) {
+            const title = `Zaza Coaching: ${clinicObj.title} (${clinicObj.subject})`;
+            const details = `Join Zaza Live Stream via Google Meet:\n${meetUrl}\n\nDaily Schedule: ${clinicObj.time} (Dec 7, 2026 – Jan 29, 2027)`;
+            const params = new URLSearchParams({
+                action: 'TEMPLATE',
+                text: title,
+                dates: `${clinicObj.calStart}/${clinicObj.calEnd}`,
+                details: details,
+                location: meetUrl,
+                recur: 'RRULE:FREQ=DAILY;UNTIL=20270129T235959Z'
+            });
+            return `https://calendar.google.com/calendar/render?${params.toString()}`;
+        }
+
+        function handleStudentPortalLogin(e) {
+            e.preventDefault();
+            const stuName = document.getElementById('stu-name').value.trim();
+            const stuClass = document.getElementById('stu-class').value;
+            const codeInput = document.getElementById('stu-code').value.trim().toUpperCase();
+
+            const idx = appState.accessCodes.findIndex(c => c.code.toUpperCase() === codeInput);
+            if (idx === -1) {
+                showToast('Invalid or deleted Online Access Code. Please confirm payment with Admin.', 'error');
+                return;
+            }
+
+            const codeObj = appState.accessCodes[idx];
+            const stamp = new Date().toLocaleString('en-UG', { dateStyle: 'medium', timeStyle: 'short' });
+            codeObj.status = 'Used / Redeemed';
+            codeObj.redeemedNote = `Redeemed by ${stuName} (${stuClass}) on ${stamp}`;
+            saveState();
+
+            document.getElementById('student-login-box').classList.add('hidden');
+            document.getElementById('student-classroom-box').classList.remove('hidden');
+
+            document.getElementById('cls-student-class').textContent = stuClass;
+            document.getElementById('cls-student-code').textContent = `CODE: ${codeObj.code}`;
+            document.getElementById('cls-welcome-title').textContent = `Welcome, ${stuName}`;
+
+            const listEl = document.getElementById('unlocked-clinics-list');
+            listEl.innerHTML = codeObj.clinics.map(k => {
+                const c = CLINICS[k];
+                const meetLink = appState.meetConfig[k] || 'https://meet.google.com';
+                const calLink = createGoogleCalendarLink(c, meetLink);
+
+                return `
+                    <div class="unlocked-clinic-item">
+                        <div>
+                            <span class="badge badge-emerald" style="margin-bottom:0.4rem;">Unlocked • ${c.time}</span>
+                            <h4 style="font-size:1.15rem; font-weight:800;">${c.title} — ${c.subject}</h4>
+                            <p style="font-size:0.8rem; color:var(--slate-300); margin-top:0.25rem;">
+                                Google Meet Room: <span class="mono" style="color:#6ee7b7; word-break:break-all;">${meetLink}</span>
+                            </p>
+                        </div>
+                        <div class="unlocked-actions">
+                            <button type="button" class="btn btn-outline-light btn-sm" onclick="copyText('${meetLink}', 'Google Meet Link')">
+                                Copy Meet Link
+                            </button>
+                            <a href="${calLink}" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">
+                                Add to Google Calendar
+                            </a>
+                            <a href="${meetLink}" target="_blank" rel="noopener noreferrer" class="btn btn-emerald btn-sm">
+                                Join Google Meet Live &rarr;
+                            </a>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            showToast(`Access Code verified! Unlocked ${codeObj.clinics.length} live clinic(s).`, 'success');
+        }
+
+        function exitStudentClassroom() {
+            document.getElementById('student-classroom-box').classList.add('hidden');
+            document.getElementById('student-login-box').classList.remove('hidden');
+            document.getElementById('stu-code').value = '';
+        }
+
+        /* =====================================================================
+           5. PRIVATE ROLE-BASED ADMIN DASHBOARD
+           ===================================================================== */
+        function openAdminModal() {
+            document.getElementById('admin-modal').classList.remove('hidden');
+            document.getElementById('admin-pass-input').focus();
+        }
+
+        function closeAdminModal() {
+            document.getElementById('admin-modal').classList.add('hidden');
+            document.getElementById('admin-pass-input').value = '';
+        }
+
+        function authenticateAdmin(e) {
+            e.preventDefault();
+            const entered = document.getElementById('admin-pass-input').value.trim();
+
+            if (entered === ADMIN_CODES.SUPER) {
+                activeAdminRole = 'SUPER';
+                closeAdminModal();
+                showAdminDashboard();
+                showToast('Authenticated as Overall Super Admin.', 'success');
+            } else if (entered === ADMIN_CODES.COORD) {
+                activeAdminRole = 'COORD';
+                closeAdminModal();
+                showAdminDashboard();
+                showToast('Authenticated as Coordinator / Monitor.', 'info');
+            } else {
+                showToast('Access Denied: Invalid Secret Admin Code.', 'error');
+            }
+        }
+
+        function showAdminDashboard() {
+            document.getElementById('site-header').classList.add('hidden');
+            document.getElementById('public-portal').classList.add('hidden');
+            document.getElementById('admin-dashboard').classList.remove('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            renderAdminUI();
+        }
+
+        function lockAdminDashboard() {
+            activeAdminRole = null;
+            document.getElementById('admin-dashboard').classList.add('hidden');
+            document.getElementById('site-header').classList.remove('hidden');
+            document.getElementById('public-portal').classList.remove('hidden');
+            showToast('Admin Dashboard locked.', 'info');
+        }
+
+        function savePermissions() {
+            if (activeAdminRole !== 'SUPER') return;
+            appState.permissions.viewRevenue = document.getElementById('chk-perm-revenue').checked;
+            appState.permissions.viewFees = document.getElementById('chk-perm-fees').checked;
+            appState.permissions.issueCodes = document.getElementById('chk-perm-issue').checked;
+            appState.permissions.deleteRecords = document.getElementById('chk-perm-delete').checked;
+            saveState();
+            renderAdminUI();
+            showToast('Coordinator visibility permissions saved.', 'success');
+        }
+
+        function saveMeetUrls(e) {
+            e.preventDefault();
+            appState.meetConfig.morning = document.getElementById('inp-meet-morning').value.trim();
+            appState.meetConfig.afternoon = document.getElementById('inp-meet-afternoon').value.trim();
+            appState.meetConfig.evening = document.getElementById('inp-meet-evening').value.trim();
+            appState.meetConfig.calendarUrl = document.getElementById('inp-cal-url').value.trim();
+            saveState();
+            showToast('Google Meet & Calendar links saved and synced!', 'success');
+        }
+
+        function renderAdminUI() {
+            const isSuper = activeAdminRole === 'SUPER';
+            const canViewRevenue = isSuper || appState.permissions.viewRevenue;
+            const canViewFees = isSuper || appState.permissions.viewFees;
+            const canIssueCodes = isSuper || appState.permissions.issueCodes;
+            const canDelete = isSuper || appState.permissions.deleteRecords;
+
+            // Role header & Super Admin visibility controls
+            const roleTag = document.getElementById('admin-role-tag');
+            const coordBanner = document.getElementById('coord-banner');
+            const superControls = document.getElementById('super-admin-controls');
+
+            if (isSuper) {
+                roleTag.textContent = 'Overall Super Admin (Full Clearance)';
+                roleTag.className = 'badge badge-gold';
+                coordBanner.classList.add('hidden');
+                superControls.classList.remove('hidden');
+                document.getElementById('btn-reset-demo').classList.remove('hidden');
+
+                document.getElementById('chk-perm-revenue').checked = appState.permissions.viewRevenue;
+                document.getElementById('chk-perm-fees').checked = appState.permissions.viewFees;
+                document.getElementById('chk-perm-issue').checked = appState.permissions.issueCodes;
+                document.getElementById('chk-perm-delete').checked = appState.permissions.deleteRecords;
+            } else {
+                roleTag.textContent = 'Coordinator / Monitor View';
+                roleTag.className = 'badge badge-emerald';
+                coordBanner.classList.remove('hidden');
+                superControls.classList.add('hidden');
+                document.getElementById('btn-reset-demo').classList.add('hidden');
+            }
+
+            // KPIs
+            document.getElementById('kpi-paid-count').textContent = appState.paidStudents.length;
+            document.getElementById('kpi-pending-count').textContent = appState.pendingClaims.length;
+
+            const usedCount = appState.accessCodes.filter(c => c.status !== 'Active / Unused').length;
+            const activeCount = appState.accessCodes.length - usedCount;
+            document.getElementById('kpi-codes-count').textContent = appState.accessCodes.length;
+            document.getElementById('kpi-codes-sub').textContent = `${activeCount} Active / ${usedCount} Used`;
+
+            const revCard = document.getElementById('kpi-revenue-card');
+            if (canViewRevenue) {
+                revCard.classList.remove('hidden');
+                const totalUgx = appState.paidStudents.reduce((s, item) => s + Number(item.amount || 0), 0);
+                document.getElementById('kpi-revenue-total').textContent = `${totalUgx.toLocaleString()} UGX`;
+            } else {
+                revCard.classList.add('hidden');
+            }
+
+            // Google Meet config inputs
+            document.getElementById('inp-meet-morning').value = appState.meetConfig.morning || '';
+            document.getElementById('inp-meet-afternoon').value = appState.meetConfig.afternoon || '';
+            document.getElementById('inp-meet-evening').value = appState.meetConfig.evening || '';
+            document.getElementById('inp-cal-url').value = appState.meetConfig.calendarUrl || '';
+
+            // Generator & Cleanup visibility
+            document.getElementById('code-generator-card').classList.toggle('hidden', !canIssueCodes);
+            document.getElementById('btn-clear-completed').classList.toggle('hidden', !canDelete);
+            document.getElementById('btn-delete-used-codes').classList.toggle('hidden', !canDelete);
+
+            // Toggle financial & delete columns
+            document.querySelectorAll('.fin-col').forEach(el => el.classList.toggle('hidden', !canViewFees));
+            document.querySelectorAll('.del-col').forEach(el => el.classList.toggle('hidden', !canDelete));
+
+            // Render Pending Claims Table
+            const pendingBody = document.getElementById('tbody-pending');
+            if (appState.pendingClaims.length === 0) {
+                pendingBody.innerHTML = `<tr><td colspan="6" style="text-align:center; color:var(--slate-400); padding:1.5rem;">No pending payment claims awaiting confirmation.</td></tr>`;
+            } else {
+                pendingBody.innerHTML = appState.pendingClaims.map((clm, i) => `
+                    <tr>
+                        <td>
+                            <strong>${clm.name}</strong>
+                            <div style="font-size:0.75rem; color:var(--slate-500);">${clm.phone}</div>
+                        </td>
+                        <td><strong>${clm.studentClass}</strong></td>
+                        <td>
+                            <span class="badge ${clm.mode === 'Online Live' ? 'badge-emerald' : 'badge-gold'}">${clm.mode}</span>
+                            <div style="font-size:0.78rem; color:var(--slate-600); margin-top:0.25rem;">${clm.details}</div>
+                        </td>
+                        ${canViewFees ? `
+                            <td><strong>${Number(clm.amount).toLocaleString()} UGX</strong></td>
+                            <td style="font-size:0.78rem;">
+                                <div>${clm.channel}</div>
+                                <div class="mono" style="color:var(--slate-500);">${clm.txId}</div>
+                            </td>
+                        ` : ''}
+                        <td style="text-align:right;">
+                            <button type="button" class="btn btn-emerald btn-sm" onclick="confirmPaymentAndIssueCode(${i})">
+                                Confirm Payment & Issue Code
+                            </button>
+                        </td>
+                    </tr>
+                `).join('');
+            }
+
+            // Render Totally Paid Students Ledger
+            const paidBody = document.getElementById('tbody-paid');
+            if (appState.paidStudents.length === 0) {
+                paidBody.innerHTML = `<tr><td colspan="7" style="text-align:center; color:var(--slate-400); padding:1.5rem;">No entries in the Totally Paid Students ledger.</td></tr>`;
+            } else {
+                paidBody.innerHTML = appState.paidStudents.map((stu, i) => `
+                    <tr>
+                        <td>
+                            <strong>${stu.name}</strong>
+                            ${stu.issuedCode ? `<div class="mono" style="font-size:0.72rem; color:var(--emerald-700);">Code: ${stu.issuedCode}</div>` : ''}
+                        </td>
+                        <td><strong>${stu.studentClass}</strong></td>
+                        <td style="font-size:0.8rem;">${stu.details}</td>
+                        ${canViewFees ? `
+                            <td><strong style="color:var(--emerald-700);">${Number(stu.amount).toLocaleString()} UGX</strong></td>
+                            <td style="font-size:0.78rem;">${stu.channel}</td>
+                        ` : ''}
+                        <td><span class="badge badge-emerald">${stu.status}</span></td>
+                        ${canDelete ? `
+                            <td style="text-align:right;">
+                                <button type="button" class="btn btn-rose-soft btn-sm" onclick="deleteSingleLedgerRow(${i})">
+                                    Delete Row
+                                </button>
+                            </td>
+                        ` : ''}
+                    </tr>
+                `).join('');
+            }
+
+            // Render Issued Access Codes Table
+            const codesBody = document.getElementById('tbody-codes');
+            if (appState.accessCodes.length === 0) {
+                codesBody.innerHTML = `<tr><td colspan="4" style="text-align:center; color:var(--slate-400); padding:1.5rem;">No online access codes issued yet.</td></tr>`;
+            } else {
+                codesBody.innerHTML = appState.accessCodes.map((c, i) => {
+                    const isUsed = c.status !== 'Active / Unused';
+                    const allowedNames = c.clinics.map(k => `${CLINICS[k].title.replace(' Clinic Live', '')} (${CLINICS[k].subject})`).join(', ');
+                    return `
+                        <tr>
+                            <td>
+                                <div class="mono" style="font-weight:800; ${isUsed ? 'text-decoration:line-through; color:var(--slate-400);' : 'color:var(--emerald-700);'}">${c.code}</div>
+                                <span class="badge ${isUsed ? 'badge-gold' : 'badge-emerald'}" style="margin-top:0.25rem;">${c.status}</span>
+                            </td>
+                            <td>
+                                <strong>${c.studentName}</strong>
+                                <div style="font-size:0.75rem; color:var(--slate-500);">${c.studentClass}</div>
+                                ${c.redeemedNote ? `<div style="font-size:0.7rem; color:#92400e; margin-top:0.15rem;">${c.redeemedNote}</div>` : ''}
+                            </td>
+                            <td style="font-size:0.78rem;">${allowedNames}</td>
+                            <td style="text-align:right;">
+                                <div style="display:inline-flex; gap:0.35rem; flex-wrap:wrap; justify-content:flex-end;">
+                                    <button type="button" class="btn btn-outline-slate btn-sm" onclick="copyStudentWhatsAppMessage(${i})">
+                                        WhatsApp Send
+                                    </button>
+                                    ${canDelete ? `
+                                        <button type="button" class="btn btn-rose-soft btn-sm" onclick="deleteSingleAccessCode(${i})">
+                                            Delete
+                                        </button>
+                                    ` : ''}
+                                </div>
+                            </td>
+                        </tr>
+                    `;
+                }).join('');
+            }
+        }
+
+        /* =====================================================================
+           6. ADMIN ACTIONS (CONFIRM PAYMENT, GENERATE & CLEANUP CODES/LEDGERS)
+           ===================================================================== */
+        function confirmPaymentAndIssueCode(index) {
+            const claim = appState.pendingClaims[index];
+            let newCode = '';
+
+            if (claim.mode === 'Online Live' && claim.clinics && claim.clinics.length > 0) {
+                newCode = `ZAZA-${Math.floor(1000 + Math.random() * 9000)}`;
+                appState.accessCodes.unshift({
+                    code: newCode,
+                    studentName: claim.name,
+                    studentClass: claim.studentClass,
+                    clinics: claim.clinics,
+                    status: 'Active / Unused',
+                    redeemedNote: ''
+                });
+            }
+
+            appState.paidStudents.unshift({
+                id: 'PAY-' + Math.floor(100 + Math.random() * 900),
+                name: claim.name,
+                studentClass: claim.studentClass,
+                details: `${claim.mode}: ${claim.details}`,
+                amount: claim.amount,
+                channel: `${claim.channel} (${claim.txId})`,
+                status: 'Completed / Totally Paid',
+                issuedCode: newCode
+            });
+
+            appState.pendingClaims.splice(index, 1);
+            saveState();
+            renderAdminUI();
+
+            if (newCode) {
+                showToast(`Payment confirmed for ${claim.name}! Issued Access Code: ${newCode}`, 'success');
+            } else {
+                showToast(`Payment confirmed for ${claim.name} and added to Totally Paid roster!`, 'success');
+            }
+        }
+
+        function generateAccessCode(e) {
+            e.preventDefault();
+            const studentName = document.getElementById('gen-stu-name').value.trim();
+            const studentClass = document.getElementById('gen-stu-class').value;
+            const custom = document.getElementById('gen-custom-code').value.trim().toUpperCase();
+            const selectedClinics = Array.from(document.querySelectorAll('.gen-clinic-cb:checked')).map(cb => cb.value);
+
+            if (selectedClinics.length === 0) {
+                showToast('Select at least one clinic for this access code.', 'error');
+                return;
+            }
+
+            const finalCode = custom || `ZAZA-${Math.floor(1000 + Math.random() * 9000)}`;
+            if (appState.accessCodes.some(c => c.code === finalCode)) {
+                showToast(`Code ${finalCode} already exists. Choose a unique code.`, 'error');
+                return;
+            }
+
+            appState.accessCodes.unshift({
+                code: finalCode,
+                studentName,
+                studentClass,
+                clinics: selectedClinics,
+                status: 'Active / Unused',
+                redeemedNote: ''
+            });
+
+            saveState();
+            renderAdminUI();
+            e.target.reset();
+            showToast(`Generated Access Code ${finalCode} for ${studentName}!`, 'success');
+        }
+
+        function copyStudentWhatsAppMessage(idx) {
+            const c = appState.accessCodes[idx];
+            const portalLink = window.location.href.split('#')[0] + '#student-portal';
+            const clinicsText = c.clinics.map(k => `${CLINICS[k].title} (${CLINICS[k].subject} • ${CLINICS[k].time})`).join(', ');
+            const text = `ZAZA ONLINE COACHING CONFIRMATION\nStudent: ${c.studentName} (${c.studentClass})\nOnline Access Code: ${c.code}\nUnlocked Clinics: ${clinicsText}\n\nEnter your code at the Student Live Portal to join Google Meet:\n${portalLink}`;
+            copyText(text, `WhatsApp Credentials for ${c.studentName}`);
+        }
+
+        function deleteSingleAccessCode(idx) {
+            const removed = appState.accessCodes.splice(idx, 1)[0];
+            saveState();
+            renderAdminUI();
+            showToast(`Deleted Access Code ${removed.code}.`, 'info');
+        }
+
+        function deleteAllUsedCodes() {
+            const before = appState.accessCodes.length;
+            appState.accessCodes = appState.accessCodes.filter(c => c.status === 'Active / Unused');
+            const deletedCount = before - appState.accessCodes.length;
+            saveState();
+            renderAdminUI();
+            if (deletedCount > 0) {
+                showToast(`Deleted ${deletedCount} used/redeemed access code(s).`, 'success');
+            } else {
+                showToast('No used access codes found to delete.', 'info');
+            }
+        }
+
+        function deleteSingleLedgerRow(idx) {
+            const removed = appState.paidStudents.splice(idx, 1)[0];
+            saveState();
+            renderAdminUI();
+            showToast(`Deleted ledger entry for ${removed.name}.`, 'info');
+        }
+
+        function clearCompletedLedgers() {
+            const count = appState.paidStudents.length;
+            if (count === 0) {
+                showToast('Paid students ledger is already empty.', 'info');
+                return;
+            }
+            appState.paidStudents = [];
+            saveState();
+            renderAdminUI();
+            showToast(`Cleared ${count} completed ledger entries.`, 'success');
+        }
+
+        function resetDemoData() {
+            appState = getDefaultState();
+            saveState();
+            renderAdminUI();
+            showToast('Demo data reset to initial state.', 'info');
+        }
+
+        /* =====================================================================
+           7. CLIPBOARD & TOAST HELPERS
+           ===================================================================== */
+        function copyText(value, label) {
+            const ta = document.createElement('textarea');
+            ta.value = value;
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            document.body.removeChild(ta);
+            showToast(`Copied ${label} to clipboard!`, 'success');
+        }
+
+        function showToast(message, type = 'success') {
+            const stack = document.getElementById('toast-stack');
+            const el = document.createElement('div');
+            el.className = `toast ${type}`;
+            el.textContent = message;
+            stack.appendChild(el);
+            setTimeout(() => {
+                el.style.opacity = '0';
+                el.style.transition = 'opacity 0.25s ease';
+                setTimeout(() => el.remove(), 260);
+            }, 3600);
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            startCountdown();
+            recalculateFee();
+        });
+    </script>
+</body>
+</html>
